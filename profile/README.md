@@ -1,4 +1,4 @@
-# FG-TIDA WG0: Use Cases, Taxonomy and Terminology (UCT)
+# FG-TIDA WG0: Use Cases, Terminology, Taxonomy and Ontology (UCTO)
 
 WG0 maintains the shared use-case register and shared vocabulary that every other FG-TIDA Working Group depends on. Any Working Group or anyone else can submit a use case into the register or draw out the ones tagged to it; any Working Group can reuse WG0's terminology instead of defining its own.
 
