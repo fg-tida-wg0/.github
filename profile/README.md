@@ -19,7 +19,7 @@ Source: [`wg0-uct-charter`](https://github.com/fg-tida-wg0/wg0-uct-charter)
 | 1 | FG-TIDA Glossary | Harmonized terms and definitions for trust, identity and agentic AI. | Not yet published | TBD |
 | 2 | Context-Sensitive Terminology Report | Candidate definitions and the context each applies in, for terms that carry more than one legitimate meaning. | Not yet published | TBD |
 | 3 | Use-Case Register | Curated, themed, Working-Group-tagged register of submitted use cases. | [Dashboard](https://fg-tida-wg0.github.io/use-cases/) | [`use-cases`](https://github.com/fg-tida-wg0/use-cases) |
-| 4 | Use-Case Review and Mapping Guidance | Short process document: how a submission is triaged and handed to a Working Group. | Not yet published | TBD |
+| 4 | Use-Case Review and Mapping Guidance | Short process document: how a submission is triaged and handed to a Working Group. | [Reviewer workflow](https://github.com/fg-tida-wg0/use-cases/blob/main/use-case-register/docs/reviewer-workflow.md) · [Getting started](https://github.com/fg-tida-wg0/use-cases/blob/main/use-case-register/docs/getting-started-for-reviewers.md) | [`use-cases`](https://github.com/fg-tida-wg0/use-cases) |
 | 5 | Taxonomy for Agentic AI Identity and Trust | A fixed set of labels for sorting use cases, identity mechanisms and delegation models. | Proposed, pending charter approval | TBD |
 | 6 | Ontology for Agentic AI Identity and Trust | A formal statement of how taxonomy concepts relate, built incrementally. | Proposed, pending charter approval | TBD |
 
